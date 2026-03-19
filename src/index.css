@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #080808;
+  --foreground: #ffffff;
+  --gold: rgba(201, 168, 76, 0.15);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Global Noise Overlay */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.03;
+}
+
+::-webkit-scrollbar {
+  height: 3px;
+  width: 3px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9a84c;
+  border-radius: 9999px;
+}
+
+::selection {
+  background: rgba(201, 168, 76, 0.30);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid #c9a84c;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Custom Studio Utilities */
+@layer utilities {
+  .studio-card {
+    @apply bg-studio-card border border-studio-gold/[0.28] shadow-card rounded-[1.25rem] transition-all duration-[350ms] ease-[cubic-bezier(0.25,0.46,0.45,0.94)];
+  }
+  
+  .studio-card-hover {
+    @apply hover:border-studio-gold/60 hover:shadow-card-hover hover:scale-[1.025] hover:-translate-y-1;
+  }
+  
+  .btn-primary {
+    @apply bg-studio-gold text-studio-black font-bold rounded-lg px-8 py-3 tracking-wider shadow-btn-primary transition-all duration-[300ms];
+  }
+  
+  .btn-primary-hover {
+    @apply hover:bg-studio-champagne hover:shadow-btn-primary-hover hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent border border-studio-gold text-studio-gold rounded-lg px-8 py-3 tracking-wider transition-all duration-[300ms];
+  }
+
+  .btn-secondary-hover {
+    @apply hover:bg-studio-gold/10 hover:shadow-btn-secondary-hover;
+  }
+
+  .skill-pill {
+    @apply bg-studio-gold/10 border border-studio-gold/25 text-studio-cream rounded-full px-[0.85rem] py-[0.3rem] text-sm transition-all duration-[300ms];
+  }
+
+  .skill-pill-hover {
+    @apply hover:bg-studio-gold/20 hover:border-studio-gold hover:text-white hover:-translate-y-[2px];
+  }
+
+  .nav-glass {
+    @apply bg-[#080808]/75 backdrop-blur-[20px] border-b border-studio-gold/[0.15];
+  }
+}
