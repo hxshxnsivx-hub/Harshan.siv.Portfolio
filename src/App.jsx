@@ -108,6 +108,16 @@ function App() {
           <Hero />
         </div>
 
+        <div id="about" className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
+          <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 70% 40%, rgba(201, 168, 76, 0.08), transparent 60%)' }} />
+          <About />
+        </div>
+
+        <div id="experience" className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
+          <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 30% 60%, rgba(201, 168, 76, 0.12), transparent 50%)' }} />
+          <Timeline />
+        </div>
+
         <div id="skills" className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
           <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 10% 80%, rgba(201, 168, 76, 0.08), transparent 50%)' }} />
           <Skills />
@@ -121,16 +131,6 @@ function App() {
         <div id="case-studies" className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
           <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 50% 50%, rgba(201, 168, 76, 0.06), transparent 70%)' }} />
           <CaseStudies />
-        </div>
-
-        <div id="experience" className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
-          <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 30% 60%, rgba(201, 168, 76, 0.12), transparent 50%)' }} />
-          <Timeline />
-        </div>
-
-        <div id="about" className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
-          <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 70% 40%, rgba(201, 168, 76, 0.08), transparent 60%)' }} />
-          <About />
         </div>
 
         <div className="slide-section w-full min-h-screen flex items-center justify-center relative py-32 border-t border-studio-gold/10">
