@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 
-const NAV_LINKS = ['Skills', 'Projects', 'Experience', 'About'];
+const NAV_LINKS = ['About', 'Experience', 'Skills', 'Projects', 'Case-Studies'];
 
 const Navigation = () => {
   const [scrolled, setScrolled] = useState(false);
