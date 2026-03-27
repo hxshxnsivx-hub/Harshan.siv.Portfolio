@@ -43,9 +43,14 @@ const Navigation = () => {
         </div>
 
         {/* CTA */}
-        <button className="interactive px-6 py-2.5 text-[11px] uppercase tracking-[0.1em] font-bold text-studio-black bg-studio-gold rounded-md hover:bg-studio-champagne hover:shadow-[0_0_20px_rgba(201,168,76,0.3)] hover:scale-105 transition-all duration-300">
+        <a 
+          href="/my_resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-block text-center interactive px-6 py-2.5 text-[11px] uppercase tracking-[0.1em] font-bold text-studio-black bg-studio-gold rounded-md hover:bg-studio-champagne hover:shadow-[0_0_20px_rgba(201,168,76,0.3)] hover:scale-105 transition-all duration-300"
+        >
           Download Resume
-        </button>
+        </a>
 
       </div>
     </motion.nav>

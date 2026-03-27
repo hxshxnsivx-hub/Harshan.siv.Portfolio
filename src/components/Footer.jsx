@@ -15,9 +15,14 @@ const Footer = () => {
         </p>
 
         <div className="animate-on-scroll">
-          <button className="interactive btn-primary btn-primary-hover mb-20 text-lg px-12 py-5">
+          <a
+            href="/my_resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block text-center interactive btn-primary btn-primary-hover mb-20 text-lg px-12 py-5"
+          >
             Download Resume
-          </button>
+          </a>
         </div>
 
         <div className="animate-on-scroll studio-card py-6 px-12 rounded-full flex items-center justify-center gap-12 w-full max-w-md">

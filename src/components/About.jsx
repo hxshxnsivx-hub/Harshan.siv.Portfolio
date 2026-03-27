@@ -26,7 +26,7 @@ const About = () => {
               I'm <strong className="text-white font-medium">HarshanSiva S.N</strong>, a 3rd year B.Tech AI &amp; ML student at Karunya Institute of Technology and Sciences in Coimbatore. 
             </p>
             <p className="text-studio-cream font-light leading-relaxed">
-              Unlike most peers who learn in isolation, I've built and shipped real AI systems: <b>AURORA</b> (an adaptive learning platform orchestrated by multi-agent LangGraph workflows), <b>AURORA Assess</b>, conversational AI bots, and <b>Bharath-Tax-Mitra</b>. These aren't GitHub repos sitting dormant—they're systems I designed, built, tested, and deployed end-to-end. That execution mindset is what separates me.
+              Unlike most peers who learn in isolation, I've built and shipped real AI systems: <b>AURORA</b> (an adaptive learning platform orchestrated by multi-agent LangGraph workflows), <b>AURORA Assess</b>, a <b>Policy-Aware AI Copilot</b>, and <b>Bharath-Tax-Mitra</b>. These aren't GitHub repos sitting dormant—they're systems I designed, built, tested, and deployed end-to-end. That execution mindset is what separates me.
             </p>
           </div>
           <div className="mt-4 pt-6 border-t border-studio-gold/10">

@@ -37,20 +37,20 @@ const CASES = [
     ]
   },
   {
-    id: "conversational-bots",
-    title: "Conversational AI Bots",
+    id: "policy-copilot",
+    title: "Policy-Aware AI Copilot",
     role: "AI Systems Builder",
-    context: "Dashboards aren't enough; learners want to talk to the system to ask for tests, understand mistakes, and get natural language explanations.",
-    solution: "A suite of conversational bots around AURORA exposing agentic capabilities and RAG layers through a chat interface.",
-    tech: "React, Next.js, OpenAI/Claude, LangChain, RAG",
+    context: "Indian startup founders struggle to navigate complex startup-related policies, schemes, and compliance questions.",
+    solution: "An AI copilot acting as a decision-support tool (rather than legal advice), emphasizing transparency, sources, and limitations.",
+    tech: "LLMs, AI Agents, RAG, Next.js, FastAPI",
     architecture: [
-      "RAG: Semantic search and vector retrieval over question banks and solutions",
-      "Orchestration: Delegates to exam generator or planner agents as tools",
-      "Frontend: Next.js UIs with streaming response support"
+      "Flows: Natural-language query flows surfacing info in organized summaries",
+      "RAG: Retrieval over policy docs for key clauses and caveats",
+      "Guardrails: Prompting constraints to ensure accurate, non-binding guidance"
     ],
     impact: [
-      "Designed tool-calling agents that safely trigger backend actions.",
-      "Mastered context-window management and summarizing history."
+      "Organized complex policy data into an easy-to-act-on format.",
+      "Developed robust pipelines for surfacing transparent sources and caveats."
     ]
   },
   {

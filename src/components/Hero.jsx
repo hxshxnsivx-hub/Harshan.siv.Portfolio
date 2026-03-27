@@ -25,9 +25,14 @@ const Hero = () => {
           <button className="interactive btn-primary btn-primary-hover">
             View AI/ML Projects
           </button>
-          <button className="interactive btn-secondary btn-secondary-hover">
+          <a
+            href="/my_resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block text-center interactive btn-secondary btn-secondary-hover"
+          >
             Download Resume
-          </button>
+          </a>
         </div>
       </div>
     </div>

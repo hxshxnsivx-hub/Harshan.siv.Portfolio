@@ -61,6 +61,18 @@ const PROJECTS = [
     ],
     tags: ["Agentic Modeling", "Supply Chain", "Networks"],
     link: "https://github.com/hxshxnsivx-hub/Distributed-Supply-Chain-Resilience-Self-Healing-Networks"
+  },
+  {
+    id: "policy-copilot",
+    title: "Policy-Aware AI Copilot",
+    tagline: "AI Compliance & Decision Support",
+    points: [
+      "Natural-language query flows for Indian startup policies.",
+      "Surfaces relevant guidelines, clauses, and caveats via RAG.",
+      "Designed as a transparent decision-support tool, not legal advice."
+    ],
+    tags: ["LLMs", "AI Agents", "RAG", "Next.js", "FastAPI"],
+    link: ""
   }
 ];
 
@@ -82,7 +94,7 @@ const Projects = () => {
         {PROJECTS.map((project, index) => (
           <div
             key={project.id}
-            className={`animate-on-scroll studio-card studio-card-hover p-8 w-full flex flex-col justify-between interactive ${index === 3 || index === 4 ? 'lg:col-span-1' : ''}`}
+            className="animate-on-scroll studio-card studio-card-hover p-8 w-full flex flex-col justify-between interactive"
           >
             <div className="relative z-10">
               <h3 className="text-2xl font-display font-bold text-white mb-2 group-hover:text-studio-champagne transition-colors">
